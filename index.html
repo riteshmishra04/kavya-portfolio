@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO 4: every page needs its own title and its own description, because they are what a search
+       result shows: the title as the blue link, the description as the lines under it. Give this page:
+         - a title that says whose site it is and what they do: Kavya Menon - web developer in training;
+         - a meta name="description" of 50 to 160 characters that says what a visitor finds here.
+       Then do the same in projects.html, about.html and contact.html, each with its own words. The title
+       of the 404 page is enough there: Page not found - Kavya Menon. -->
+  <title>Kavya Menon - web developer in training</title>
+<meta name="description" content="Explore Kavya Menon's web development portfolio, featuring creative websites, JavaScript projects and accessible designs.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+
+  
+<header class="site-head">
+  <a class="site-name" href="index.html">Kavya Menon</a>
+
+  <nav class="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <main id="main" class="page">
+    <section class="hero">
+      <p class="eyebrow">Web developer in training</p>
+      <h1>Hi, I am Kavya. I build small websites that load fast and work for everyone.</h1>
+      <p class="lead">Landing pages, small JavaScript apps and pages that talk to public APIs, written by hand
+        and tested with a keyboard and a screen reader.</p>
+      <p class="actions">
+        <a class="button" href="projects.html">See my projects</a>
+        <a class="button quiet" href="contact.html">Get in touch</a>
+      </p>
+    </section>
+
+    <section class="featured" aria-labelledby="featured-title">
+      <h2 id="featured-title">Latest project</h2>
+      <!-- TODO 5 (with the screenshots on projects.html): this picture is the full-size screenshot, straight
+           from the screen. Make a smaller copy in images/ as the guide shows (1200 pixels wide, WebP), then
+           point src at the copy and set width and height to the copy's size. This is the first picture on
+           the first screen, so it is NOT lazy: the browser should fetch it at once. -->
+      <figure>
+        <img src="images/kettle-lane.webp" width="2160" height="1350"
+             alt="The Kettle Lane home page: a big headline about chai and coffee, two buttons, and a drawing of a green kettle and two cups">
+        <figcaption>Kettle Lane, a landing page for a made-up cafe, with a menu that folds away on phones.
+          <a href="projects.html#kettle-lane">Read about it</a></figcaption>
+      </figure>
+    </section>
+  </main>
+
+
+<footer class="site-foot">
+  <p>
+    Kavya Menon, Kochi.
+    Email:
+    <a href="mailto:kavya.menon@example.com">kavya.menon@example.com</a>
+  </p>
+</footer>
+</body>
+
+</html>
